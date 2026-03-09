@@ -1,5 +1,8 @@
 # Ecoyaan Checkout Flow
 
+## Live Demo
+https://ecoyaan-checkout-flow-tau.vercel.app/cart
+
 A production-grade, multi-step checkout experience built with **Next.js 15**, **TypeScript**, **Tailwind CSS v4**, **Zustand**, **react-hook-form**, and **zod**. Demonstrates real server-side rendering, clean state management, form validation, route guards, and a polished responsive UI.
 
 ---
